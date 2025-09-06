@@ -1,0 +1,97 @@
+{
+  "workbench.colorTheme": "Tokyo Night Light",
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "windsurf.autocompleteSpeed": "fast",
+  "go.toolsManagement.autoUpdate": true,
+  "windsurf.autoExecutionPolicy": "off",
+  "windsurf.chatFontSize": "default",
+  "windsurf.explainAndFixInCurrentConversation": true,
+  "vim.easymotion": true,
+  "vim.incsearch": true,
+  "vim.useSystemClipboard": true,
+  "vim.useCtrlKeys": true,
+  "vim.hlsearch": true,
+  "vim.searchHighlightColor": "rgba(255, 255, 0, 1)",
+  "vim.insertModeKeyBindings": [
+    {
+      "before": ["j", "j"],
+      "after": ["<Esc>"]
+    }
+  ],
+  "vim.normalModeKeyBindingsNonRecursive": [
+    {
+      "before": ["<leader>", "d"],
+      "after": ["d", "d"]
+    },
+    {
+      "before": ["K"],
+      "commands": ["lineBreakInsert"],
+      "silent": true
+    },
+    {
+      "before": ["g", "h"],
+      "after": ["<C-w>", "h"]
+    },
+    {
+      "before": ["g", "j"],
+      "after": ["<C-w>", "j"]
+    },
+    {
+      "before": ["g", "k"],
+      "after": ["<C-w>", "k"]
+    },
+    {
+      "before": ["g", "l"],
+      "after": ["<C-w>", "l"]
+    },
+    {
+      "before": [";"],
+      "after": [":"]
+    },
+    {
+      "before": ["<C-a>"],
+      "after": ["g", "g", "<S-v>", "G"]
+    },
+    {
+      "before": ["<C-f>"],
+      "commands": [
+          "workbench.action.quickOpen",
+      ]
+    },
+  ],
+  "vim.leader": "<space>",
+  "extensions.experimental.affinity": {
+    "vscodevim.vim": 1
+  },
+
+  "vim.statusBarColorControl": true,
+  "vim.useSystemClipboard": true,
+  "vim.statusBarColors.insert": "#330f13",
+  "vim.statusBarColors.normal": "#0f332f",
+
+  "window.commandCenter": true,
+  "workbench.activityBar.location": "bottom",
+  "workbench.colorCustomizations": {
+    "statusBar.background": "#0f332f",
+    "statusBar.noFolderBackground": "#0f332f",
+    "statusBar.debuggingBackground": "#0f332f",
+    "statusBar.foreground": "#ffffff",
+    "statusBar.debuggingForeground": "#ffffff"
+  },
+  "editor.fontSize": 10,
+  "editor.tabSize": 2,
+
+ "indentRainbow.lightIndicatorStyleLineWidth": 1,
+ "editor.guides.indentation": false,
+ "indentRainbow.colors": [
+   "rgba(255, 255, 64, 0.3)",
+   "rgba(127, 255, 127, 0.3)",
+   "rgba(255, 127, 255, 0.3)",
+   "rgba(79, 236, 236, 0.3)"
+ ]
+}
